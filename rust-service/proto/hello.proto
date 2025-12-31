@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package hello;
+
+option go_package = "./proto";
+
+// Hello service definition
+service HelloService {
+  rpc SayHello (HelloRequest) returns (HelloResponse);
+}
+
+// Request message
+message HelloRequest {
+  string name = 1;
+}
+
+// Response message
+message HelloResponse {
+  string message = 1;
+}
